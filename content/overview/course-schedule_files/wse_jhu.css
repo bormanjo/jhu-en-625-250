@@ -1,0 +1,2074 @@
+/* WSE Canvas build: a8f3b27e0c067369. Generated from src/live. */
+/* WSE authored-content foundations. Canvas continues to own its shell, page
+   title, typography defaults, links, controls, and responsive grid. */
+.cbt-content {
+    container-name: wse-content;
+    container-type: inline-size;
+    position: relative;
+    width: 100%;
+    margin: 0 0 2.25rem;
+}
+
+.cbt-content.cbt-content--centered {
+    max-width: 70.25rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* Defaults apply inside authored content only. Quiz scopes cover Classic
+   instructions, question/answer HTML, and feedback HTML. New Quizzes marks
+   authored instructions, items, and feedback separately from the quiz UI.
+   In quiz-taking, focusable top-level item groups contain stimuli and text
+   blocks. They have one extra wrapper in one-question-at-a-time layouts.
+   Results render both in a separate list, where the first panel has a title
+   wrapper immediately followed by the focusable authored-content wrapper. */
+#wiki_page_show > .user_content :is(h2, h3, h4, h5, h6),
+#course_syllabus.user_content[data-resource-type="syllabus.body"] :is(h2, h3, h4, h5, h6),
+#assignment_show > .description :is(h2, h3, h4, h5, h6),
+[data-testid="assignments-2-assignment-description"].user_content :is(h2, h3, h4, h5, h6),
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) :is(h2, h3, h4, h5, h6),
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) :is(h2, h3, h4, h5, h6),
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) :is(h2, h3, h4, h5, h6),
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) :is(h2, h3, h4, h5, h6),
+#tinymce :is(h2, h3, h4, h5, h6),
+.mce-content-body :is(h2, h3, h4, h5, h6),
+.cbt-content :is(h2, h3, h4, h5, h6) {
+    color: var(--wse-heading-color, var(--wse-navy));
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+#wiki_page_show > .user_content h2,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] h2,
+#assignment_show > .description h2,
+[data-testid="assignments-2-assignment-description"].user_content h2,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) h2,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) h2,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) h2,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) h2,
+#tinymce h2,
+.mce-content-body h2,
+.cbt-content h2 {
+    font-size: 1.75rem;
+}
+
+#wiki_page_show > .user_content h3,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] h3,
+#assignment_show > .description h3,
+[data-testid="assignments-2-assignment-description"].user_content h3,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) h3,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) h3,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) h3,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) h3,
+#tinymce h3,
+.mce-content-body h3,
+.cbt-content h3 {
+    font-size: 1.5rem;
+}
+
+#wiki_page_show > .user_content h4,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] h4,
+#assignment_show > .description h4,
+[data-testid="assignments-2-assignment-description"].user_content h4,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) h4,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) h4,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) h4,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) h4,
+#tinymce h4,
+.mce-content-body h4,
+.cbt-content h4 {
+    font-size: 1.25rem;
+}
+
+#wiki_page_show > .user_content h5,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] h5,
+#assignment_show > .description h5,
+[data-testid="assignments-2-assignment-description"].user_content h5,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) h5,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) h5,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) h5,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) h5,
+#tinymce h5,
+.mce-content-body h5,
+.cbt-content h5 {
+    font-size: 1rem;
+}
+
+#wiki_page_show > .user_content h6,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] h6,
+#assignment_show > .description h6,
+[data-testid="assignments-2-assignment-description"].user_content h6,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) h6,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) h6,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) h6,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) h6,
+#tinymce h6,
+.mce-content-body h6,
+.cbt-content h6 {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+}
+
+.cbt-content hr,
+#tinymce hr,
+.jhu-hr {
+    display: block;
+    clear: both;
+    height: 0;
+    margin: 3rem 0 2rem;
+    border: 0;
+    border-top: 2px solid var(--wse-border);
+}
+
+/* Border-box is limited to WSE-authored components. */
+.cbt-content,
+[class^="cbt-"],
+[class*=" cbt-"],
+[class^="jhu-"],
+[class*=" jhu-"],
+[class^="JHU-"],
+[class*=" JHU-"],
+[class^="wse-"],
+[class*=" wse-"],
+[class^="ai-use-"],
+[class*=" ai-use-"],
+.staff-card,
+.citation-items,
+.zoom-link-container,
+.icon-heading {
+    box-sizing: border-box;
+}
+
+/* Canvas grid breakpoints follow the viewport, but the persistent course
+   navigation can leave authored content much narrower. Keep Canvas's grid and
+   stack only WSE-authored rows when their actual content container is narrow. */
+@container wse-content (max-width: 34rem) {
+    .cbt-content .grid-row {
+        row-gap: 1.5rem;
+    }
+
+    .cbt-content .grid-row > :is([class^="col-"], [class*=" col-"]) {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+        min-width: 0;
+    }
+}
+
+@supports not (container-type: inline-size) {
+    @media (max-width: 48rem) {
+        .cbt-content .grid-row {
+            row-gap: 1.5rem;
+        }
+
+        .cbt-content .grid-row > :is([class^="col-"], [class*=" col-"]) {
+            width: 100%;
+            max-width: 100%;
+            flex: 0 0 100%;
+            min-width: 0;
+        }
+    }
+}
+
+@media print {
+    .cbt-content {
+        margin-bottom: 1.5rem;
+    }
+}
+:root {
+    --wse-navy: #002d72;
+    --wse-blue: #005eb8;
+    --wse-spirit-blue: #68ace5;
+    --wse-green: #006d5b;
+    --wse-red: #c62828;
+    --wse-yellow: #f1c400;
+    --wse-black: #1a1a1a;
+    --wse-text: #273540;
+    --wse-muted-text: #57575c;
+    --wse-surface: #f6f6f6;
+    --wse-white: #fff;
+    --wse-border: #e0e0e0;
+    --wse-focus-inner: #fff;
+    --wse-focus-outer: #002d72;
+    --wse-space-1: 0.25rem;
+    --wse-space-2: 0.5rem;
+    --wse-space-3: 1rem;
+    --wse-space-4: 1.5rem;
+    --wse-space-5: 2rem;
+    --wse-space-6: 3rem;
+    --wse-component-separation: var(--wse-space-6);
+
+    /* Compatibility aliases used by the existing banner and behavior layer. */
+    --cbt-blue: var(--wse-navy);
+    --cbt-spiritblue: var(--wse-spirit-blue);
+    --cbt-white: var(--wse-white);
+    --cbt-yellow: var(--wse-yellow);
+    --cbt-link-hover-color: var(--wse-green);
+    --cbt-link-on-dark-color: var(--wse-white);
+    --cbt-link-on-dark-hover-color: var(--wse-yellow);
+    --cbt-focus-inner: var(--wse-focus-inner);
+    --cbt-focus-outer: var(--wse-focus-outer);
+    --wse-font-weight-normal: 400;
+    --wse-font-weight-medium: 500;
+    --wse-font-weight-bold: 700;
+}
+
+/* Canvas continues to own link typography, visited state, and keyboard focus.
+   This authored-Page-only supplement makes pointer hover perceptible while
+   leaving command controls and links on dark WSE surfaces to their components. */
+#wiki_page_show > .user_content a:not(.Button, [role="button"], .cbt-tab-trigger, .cbt-accordion-trigger, .cbt-progress-button, .cbt-button, .jhu-button):not(.cbt-banner-header a, .jhu-dk-blue a, .JHU-footer a, .zoom-link a):hover,
+#tinymce a:not(.Button, [role="button"], .cbt-tab-trigger, .cbt-accordion-trigger, .cbt-progress-button, .cbt-button, .jhu-button):not(.cbt-banner-header a, .jhu-dk-blue a, .JHU-footer a, .zoom-link a):hover,
+.mce-content-body a:not(.Button, [role="button"], .cbt-tab-trigger, .cbt-accordion-trigger, .cbt-progress-button, .cbt-button, .jhu-button):not(.cbt-banner-header a, .jhu-dk-blue a, .JHU-footer a, .zoom-link a):hover,
+.cbt-content a:not(.Button, [role="button"], .cbt-tab-trigger, .cbt-accordion-trigger, .cbt-progress-button, .cbt-button, .jhu-button):not(.cbt-banner-header a, .jhu-dk-blue a, .JHU-footer a, .zoom-link a):hover {
+    color: var(--wse-green);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+/* Canvas continues to own button colors and states. This authored-Page-only
+   supplement makes its subtle hover color shift easier to perceive without
+   changing dimensions or affecting Canvas shell controls. */
+#wiki_page_show > .user_content :is(a, button).Button:not(:disabled):not([aria-disabled="true"]):not(:focus-visible):hover,
+.cbt-content :is(a, button).Button:not(:disabled):not([aria-disabled="true"]):not(:focus-visible):hover {
+    box-shadow: inset 0 0 0 2px currentColor;
+}
+
+/* Optional layout wrapper for a standalone group of related Page actions.
+   Canvas continues to own the buttons and every button interaction state. */
+.wse-action-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--wse-space-2);
+    margin: var(--wse-component-separation) 0;
+}
+
+.wse-icon-heading,
+.icon-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.wse-icon-heading > i,
+.icon-heading > i {
+    flex: 0 0 auto;
+    color: var(--wse-navy);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.wse-icon-heading > :is(h2, h3, h4),
+.icon-heading > :is(h2, h3, h4) {
+    margin: 0;
+    color: var(--wse-navy);
+    line-height: 1.25;
+}
+
+.wse-checklist {
+    display: grid;
+    gap: 0.75rem;
+    margin: 1rem 0 var(--wse-component-separation);
+    padding: 0;
+    list-style: none;
+}
+
+.wse-checklist > li {
+    display: grid;
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+    gap: 0.625rem;
+    align-items: start;
+}
+
+.wse-checklist > li > i {
+    color: var(--wse-green);
+    line-height: 1.5;
+}
+
+.wse-media-figure {
+    margin: 0 0 var(--wse-component-separation);
+}
+
+.wse-media-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wse-media-figure figcaption {
+    margin-top: 0.5rem;
+    color: var(--wse-muted-text);
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
+.wse-native-replacement {
+    margin: 0 0 var(--wse-component-separation);
+    padding: 1.25rem 1.5rem;
+    border-left: 0.5rem solid var(--wse-spirit-blue);
+    background: var(--wse-surface);
+}
+
+.wse-native-replacement > :first-child {
+    margin-top: 0;
+}
+
+.wse-native-replacement > :last-child {
+    margin-bottom: 0;
+}
+
+@media (forced-colors: active) {
+    .wse-native-replacement {
+        border-left-color: Highlight;
+    }
+}
+/* Accordions are progressive enhancement: content is visible until JS creates
+   a real disclosure button and applies the native hidden attribute. */
+.cbt-accordion-list {
+    margin: 0 0 var(--wse-component-separation);
+    border: 0;
+    background: var(--wse-white);
+}
+
+.cbt-accordion-header {
+    margin: 0;
+    padding: 0.875rem 1.25rem 0.875rem 1.75rem;
+    border: 1px solid var(--wse-border);
+    background: var(--wse-surface);
+    box-shadow: inset 0.5rem 0 0 var(--wse-spirit-blue);
+    color: var(--wse-navy);
+}
+
+.cbt-accordion-header > :is(h2, h3, h4) {
+    margin: 0;
+    color: inherit;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.cbt-accordion-trigger {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    line-height: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: color 0.15s ease-in-out;
+}
+
+.cbt-accordion-trigger:hover {
+    color: var(--wse-green);
+}
+
+.cbt-accordion-trigger:focus-visible {
+    outline: 0;
+    box-shadow: 0 0 0 2px var(--wse-focus-inner), 0 0 0 5px var(--wse-focus-outer);
+}
+
+.cbt-accordion-trigger .cbt-accordion-state-icon {
+    display: inline-grid;
+    width: 2rem;
+    height: 2rem;
+    flex: 0 0 2rem;
+    place-items: center;
+    border-radius: 50%;
+    color: inherit;
+    font-size: 1.25rem;
+    font-style: normal;
+    line-height: 1;
+    transition: background-color 0.15s ease-in-out, color 0.15s ease-in-out;
+}
+
+.cbt-accordion-trigger .cbt-accordion-state-icon::before {
+    display: block;
+    width: 1em;
+    height: 1em;
+    margin: 0;
+    font-size: 1em;
+    line-height: 1;
+    text-align: center;
+}
+
+.cbt-accordion-trigger:hover .cbt-accordion-state-icon,
+.cbt-accordion-trigger[aria-expanded="true"] .cbt-accordion-state-icon {
+    background: rgba(104, 172, 229, 0.24);
+}
+
+.cbt-accordion-content {
+    padding: 1.25rem 1.5rem 1.5rem;
+    border: 1px solid var(--wse-border);
+    border-top: 0;
+    background: var(--wse-surface);
+}
+
+.cbt-accordion-content > :first-child {
+    margin-top: 0;
+}
+
+.cbt-accordion-content > :last-child {
+    margin-bottom: 0;
+}
+
+.cbt-accordion-list[data-cbt-accordion-ready="true"] .cbt-answer {
+    display: none !important;
+}
+
+/* Compact navy variant from the original component set. */
+.cbt-accordion-list.accordion-2 .cbt-accordion-header {
+    --wse-heading-color: var(--wse-white);
+
+    padding-left: 1.25rem;
+    border-left: 0;
+    background: var(--wse-navy);
+    box-shadow: none;
+    color: var(--wse-white);
+}
+
+.cbt-accordion-list.accordion-2 .cbt-accordion-trigger {
+    color: var(--wse-white);
+}
+
+.cbt-accordion-list.accordion-2 .cbt-accordion-trigger:hover {
+    color: var(--wse-yellow);
+}
+
+.cbt-accordion-list.accordion-2 .cbt-accordion-trigger:hover .cbt-accordion-state-icon,
+.cbt-accordion-list.accordion-2 .cbt-accordion-trigger[aria-expanded="true"] .cbt-accordion-state-icon {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.cbt-accordion-list.accordion-2 .cbt-accordion-content {
+    border: 1px solid var(--wse-border);
+    border-top: 0;
+}
+
+.cbt-accordion-stacked > .cbt-accordion-list,
+.cbt-accordion-list.cbt-accordion-stacked {
+    margin-bottom: 0;
+}
+
+.cbt-accordion-stacked > .cbt-accordion-list + .cbt-accordion-list {
+    margin-top: -1px;
+}
+
+/* The RCE does not run theme behavior, so every panel must remain editable. */
+#tinymce .cbt-accordion-content,
+#tinymce .cbt-accordion-content[hidden],
+#tinymce .cbt-answer,
+.mce-content-body .cbt-accordion-content,
+.mce-content-body .cbt-accordion-content[hidden],
+.mce-content-body .cbt-answer {
+    display: block !important;
+    visibility: visible !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    opacity: 1 !important;
+}
+
+@media (max-width: 34rem) {
+    .cbt-accordion-header {
+        padding: 0.75rem 1rem 0.75rem 1.5rem;
+    }
+
+    .cbt-accordion-list.accordion-2 .cbt-accordion-header {
+        padding-left: 1rem;
+    }
+
+    .cbt-accordion-header > :is(h2, h3, h4) {
+        font-size: 1.25rem;
+    }
+
+    .cbt-accordion-content {
+        padding: 1rem;
+    }
+}
+
+@media print {
+    .cbt-accordion-list[data-cbt-accordion-ready="true"] .cbt-accordion-content[hidden],
+    .cbt-accordion-content[hidden] {
+        display: block !important;
+    }
+
+    .cbt-accordion-list.accordion-2 .cbt-accordion-header {
+        --wse-heading-color: #000;
+
+        border: 1px solid #000;
+        background: transparent;
+        color: #000;
+    }
+
+    .cbt-accordion-list.accordion-2 .cbt-accordion-trigger {
+        color: #000;
+    }
+
+    .cbt-accordion-state-icon {
+        display: none;
+    }
+}
+
+@media (forced-colors: active) {
+    .cbt-accordion-trigger:focus-visible {
+        outline: 3px solid Highlight;
+        box-shadow: none;
+    }
+}
+/* Plain semantic quotations receive the WSE treatment on Canvas Pages, in
+   Assignment descriptions, Discussion messages, Announcement bodies, in the
+   RCE, or inside the optional authored-content wrapper. Named variants remain
+   available for emphasis. */
+#wiki_page_show > .user_content blockquote,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] blockquote,
+#assignment_show > .description blockquote,
+[data-testid="assignments-2-assignment-description"].user_content blockquote,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) blockquote,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) blockquote,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) blockquote,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) blockquote,
+#tinymce blockquote,
+.mce-content-body blockquote,
+.cbt-content blockquote,
+.jhu-blockquote,
+.jhu-lt-blue,
+.jhu-dk-blue,
+.ai-use-red,
+.ai-use-yellow,
+.ai-use-green {
+    margin: 0 0 var(--wse-component-separation);
+    padding: 1.5rem 1.5rem 1.5rem 2rem;
+    border: 0;
+    border-left: var(--wse-blockquote-border-width, 0.5rem) solid var(--wse-blockquote-accent, var(--wse-spirit-blue));
+    background: var(--wse-blockquote-background, var(--wse-surface));
+    color: var(--wse-blockquote-color, var(--wse-text));
+    font: inherit;
+}
+
+/* Canvas gives native blockquotes lighter typography. Preserve ordinary body
+   text inside the WSE quotation and AI-policy treatments. */
+#wiki_page_show > .user_content blockquote :is(p, li),
+#course_syllabus.user_content[data-resource-type="syllabus.body"] blockquote :is(p, li),
+#assignment_show > .description blockquote :is(p, li),
+[data-testid="assignments-2-assignment-description"].user_content blockquote :is(p, li),
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) blockquote :is(p, li),
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) blockquote :is(p, li),
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) blockquote :is(p, li),
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) blockquote :is(p, li),
+#tinymce blockquote :is(p, li),
+.mce-content-body blockquote :is(p, li),
+.cbt-content blockquote :is(p, li),
+:is(.jhu-blockquote, .jhu-lt-blue, .jhu-dk-blue, .ai-use-red, .ai-use-yellow, .ai-use-green) :is(p, li) {
+    color: inherit;
+    font: inherit;
+}
+
+#wiki_page_show > .user_content blockquote > :first-child,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] blockquote > :first-child,
+#assignment_show > .description blockquote > :first-child,
+[data-testid="assignments-2-assignment-description"].user_content blockquote > :first-child,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) blockquote > :first-child,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) blockquote > :first-child,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) blockquote > :first-child,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) blockquote > :first-child,
+#tinymce blockquote > :first-child,
+.mce-content-body blockquote > :first-child,
+.cbt-content blockquote > :first-child,
+.jhu-blockquote > :first-child,
+.jhu-lt-blue > :first-child,
+.jhu-dk-blue > :first-child,
+.ai-use-red > :first-child,
+.ai-use-yellow > :first-child,
+.ai-use-green > :first-child {
+    margin-top: 0;
+}
+
+#wiki_page_show > .user_content blockquote > :last-child,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] blockquote > :last-child,
+#assignment_show > .description blockquote > :last-child,
+[data-testid="assignments-2-assignment-description"].user_content blockquote > :last-child,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) blockquote > :last-child,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) blockquote > :last-child,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) blockquote > :last-child,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) blockquote > :last-child,
+#tinymce blockquote > :last-child,
+.mce-content-body blockquote > :last-child,
+.cbt-content blockquote > :last-child,
+.jhu-blockquote > :last-child,
+.jhu-lt-blue > :last-child,
+.jhu-dk-blue > :last-child,
+.ai-use-red > :last-child,
+.ai-use-yellow > :last-child,
+.ai-use-green > :last-child {
+    margin-bottom: 0;
+}
+
+.jhu-lt-blue {
+    --wse-blockquote-background: #eaf4fb;
+}
+
+.jhu-dk-blue {
+    --wse-blockquote-border-width: 0;
+    --wse-blockquote-background: var(--wse-navy);
+    --wse-blockquote-color: var(--wse-white);
+    --wse-heading-color: var(--wse-white);
+}
+
+.jhu-dk-blue :is(h2, h3, h4, p, li, strong, em) {
+    color: inherit;
+}
+
+.jhu-dk-blue a,
+.jhu-dk-blue a:visited {
+    color: var(--wse-white);
+    text-decoration: underline;
+}
+
+.jhu-dk-blue a:hover,
+.jhu-dk-blue a:focus-visible {
+    color: var(--wse-yellow);
+}
+
+.ai-use-red {
+    --wse-blockquote-accent: var(--wse-red);
+}
+
+.ai-use-yellow {
+    --wse-blockquote-accent: var(--wse-yellow);
+}
+
+.ai-use-green {
+    --wse-blockquote-accent: #4f7c23;
+}
+
+.jhu-blockquote-author {
+    margin: calc(0rem - var(--wse-space-5) - var(--wse-space-1)) 0 var(--wse-component-separation) 2.5rem;
+    color: var(--wse-navy);
+    font-weight: 700;
+}
+
+/* Informational callouts are explicit components, not broad blockquote rules. */
+.jhu-callout,
+.jhu-callout-container {
+    margin: 0 0 var(--wse-component-separation);
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--wse-border);
+    border-left: 0.5rem solid var(--wse-spirit-blue);
+    background: var(--wse-white);
+}
+
+.jhu-callout-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+}
+
+.jhu-callout__content,
+.content__jhu-callout {
+    flex: 1 1 24rem;
+    min-width: 0;
+}
+
+.jhu-callout :first-child,
+.jhu-callout-container :first-child {
+    margin-top: 0;
+}
+
+.jhu-callout :last-child,
+.jhu-callout-container :last-child {
+    margin-bottom: 0;
+}
+
+.callout-link {
+    flex: 0 0 auto;
+}
+
+.citation-items,
+.jhu_citation_items {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin: 0 0 var(--wse-component-separation);
+    padding: 1.25rem;
+    border: 1px solid var(--wse-border);
+    background: var(--wse-white);
+}
+
+.citation-items > :first-child,
+.jhu_citation_items > :first-child {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-top: 0;
+}
+
+.citation-items > :last-child,
+.jhu_citation_items > :last-child {
+    margin-bottom: 0;
+}
+
+.citation-items__citation-pic,
+.citation-items_citation-pic,
+img.citation-items__citation-pic,
+img.citation-items_citation-pic {
+    flex: 0 0 5rem;
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+}
+
+.JHU-footer {
+    --wse-heading-color: var(--wse-white);
+
+    margin-top: 2.5rem;
+    padding: 1.5rem 0;
+    background: var(--wse-black);
+    color: var(--wse-white);
+}
+
+.JHU-footer-container {
+    display: flex;
+    width: min(100%, 75rem);
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.JHU-footer-column {
+    flex: 1 1 17.5rem;
+    min-width: 0;
+}
+
+.JHU-footer :is(h2, h3, h4, p, li, strong) {
+    color: inherit;
+}
+
+.JHU-footer p:last-child {
+    margin-bottom: 0;
+}
+
+.JHU-footer a,
+.JHU-footer a:visited {
+    color: var(--wse-white);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.JHU-footer a:hover,
+.JHU-footer a:focus-visible {
+    color: var(--wse-yellow);
+}
+
+@media (max-width: 34rem) {
+    .jhu-blockquote,
+    .jhu-lt-blue,
+    .jhu-dk-blue,
+    .ai-use-red,
+    .ai-use-yellow,
+    .ai-use-green {
+        padding: 1.25rem;
+    }
+
+    .citation-items,
+    .jhu_citation_items {
+        flex-direction: column;
+    }
+
+    .JHU-footer-container {
+        padding: 0 1.25rem;
+    }
+}
+
+@media print {
+    .JHU-footer {
+        --wse-heading-color: #000;
+
+        border-top: 1px solid #000;
+        background: transparent;
+        color: #000;
+    }
+
+    .JHU-footer a,
+    .JHU-footer a:visited {
+        color: #000;
+    }
+}
+.cbt-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(16rem, 3fr);
+    container-name: cbt-banner;
+    container-type: inline-size;
+    width: 100%;
+    margin-bottom: 1.25rem;
+    background-color: var(--cbt-blue);
+    color: var(--cbt-white);
+}
+
+.cbt-banner:not(.cbt-image-banner) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.cbt-banner-header {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-width: 0;
+    padding: 2rem 2.5rem;
+}
+
+.cbt-banner-header h1,
+.cbt-banner-header h2,
+.cbt-banner-header h3,
+.cbt-banner-header h4,
+.cbt-banner-header h5,
+.cbt-banner-header h6,
+.cbt-banner-header p,
+.cbt-banner-header li,
+.cbt-banner-header span,
+.cbt-banner-header strong,
+.cbt-banner-header em {
+    color: inherit !important;
+}
+
+.cbt-banner-header h1,
+.cbt-banner-header h2 {
+    max-width: 100%;
+    margin: 0 0 0.75rem !important;
+    font-size: 2.25rem !important;
+    font-weight: var(--wse-font-weight-bold) !important;
+    line-height: 1.15 !important;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.cbt-banner-header p {
+    margin: 0 0 0.75rem !important;
+    font-size: 1rem !important;
+    font-weight: var(--wse-font-weight-normal) !important;
+    line-height: 1.5 !important;
+}
+
+.cbt-banner-header > :last-child {
+    margin-bottom: 0 !important;
+}
+
+.cbt-banner-header .sub-heading {
+    margin: 0 0 0.5rem !important;
+    font-size: 1.25rem !important;
+    font-weight: var(--wse-font-weight-medium) !important;
+    line-height: 1.3 !important;
+}
+
+.cbt-banner-header a,
+.cbt-banner-header a:visited {
+    color: var(--cbt-link-on-dark-color) !important;
+    text-decoration: underline !important;
+    text-underline-offset: 0.15em;
+}
+
+.cbt-banner-header a:hover,
+.cbt-banner-header a:focus-visible {
+    color: var(--cbt-link-on-dark-hover-color) !important;
+}
+
+/* Optional authored module context. Canvas remains the authoritative breadcrumb. */
+.cbt-banner-context {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem 0.5rem;
+    max-width: 100%;
+    margin: 0 0 0.875rem;
+    padding: 0.5rem 1rem;
+    box-sizing: border-box;
+    border: 1px solid rgb(0 45 114 / 16%);
+    border-radius: 999px;
+    background: var(--cbt-white);
+    color: var(--cbt-blue);
+    font-size: 0.9375rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.cbt-banner-header .cbt-banner-context a,
+.cbt-banner-header .cbt-banner-context a:visited {
+    color: var(--cbt-blue) !important;
+}
+
+.cbt-banner-header .cbt-banner-context a:hover,
+.cbt-banner-header .cbt-banner-context a:focus-visible {
+    color: var(--wse-green) !important;
+}
+
+.cbt-banner-context__separator {
+    flex: 0 0 auto;
+}
+
+.cbt-banner-context__current {
+    font-weight: var(--wse-font-weight-bold);
+}
+
+.cbt-homepage-banner .sub-heading {
+    display: none;
+}
+
+.cbt-image-banner > .cbt-banner-image {
+    position: relative;
+    grid-column: 2;
+    grid-row: 1;
+    display: none;
+    min-width: 0;
+    min-height: 18rem;
+    overflow: hidden;
+}
+
+.cbt-image-banner > .cbt-banner-image.cbt-banner-image--content,
+.cbt-image-banner > .cbt-banner-image:last-of-type {
+    display: block;
+}
+
+@supports selector(.cbt-banner-image:has(~ .cbt-banner-image)) {
+    .cbt-image-banner > .cbt-banner-image:not(:has(~ .cbt-banner-image)) {
+        display: block;
+    }
+}
+
+.cbt-image-banner > .cbt-banner-image.cbt-banner-image--content ~ .cbt-banner-image {
+    display: none;
+}
+
+.cbt-image-banner > .cbt-banner-image img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cbt-homepage-banner > .cbt-banner-image img {
+    object-position: left center;
+}
+
+.cbt-topic-module-banner .module-theme-holder,
+.jhu-theme-holder {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 2.5rem;
+}
+
+/* Canvas owns the page breadcrumb. This legacy authored placeholder is retired. */
+.cbt-banner .jhu-breadcrumb {
+    display: none;
+}
+
+/* Keep every legacy image region visible while an author is editing the page. */
+#tinymce .cbt-image-banner,
+.mce-content-body .cbt-image-banner {
+    display: block;
+}
+
+#tinymce .cbt-image-banner > .cbt-banner-image,
+.mce-content-body .cbt-image-banner > .cbt-banner-image {
+    display: block;
+    min-height: 0;
+    margin: 0.75rem 0;
+    overflow: visible;
+    outline: 2px dashed var(--cbt-spiritblue);
+}
+
+#tinymce .cbt-image-banner > .cbt-banner-image img,
+.mce-content-body .cbt-image-banner > .cbt-banner-image img {
+    position: static;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Canvas navigation reduces the content column well before the viewport is 768px. */
+@container cbt-banner (max-width: 46rem) {
+    .cbt-banner-header {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        padding: 1.5rem;
+    }
+
+    .cbt-banner-header h1,
+    .cbt-banner-header h2 {
+        font-size: 1.75rem !important;
+    }
+
+    .cbt-image-banner > .cbt-banner-image {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-height: 12rem;
+    }
+}
+
+/* Fallback for browsers without container-query support. */
+@media (max-width: 1100px) {
+    .cbt-banner,
+    .cbt-banner.cbt-image-banner {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cbt-banner-header {
+        grid-column: 1;
+        grid-row: 1;
+        padding: 1.5rem;
+    }
+
+    .cbt-banner-header h1,
+    .cbt-banner-header h2 {
+        font-size: 1.75rem !important;
+    }
+
+    .cbt-image-banner > .cbt-banner-image {
+        grid-column: 1;
+        grid-row: 2;
+        min-height: 12rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .cbt-topic-module-banner .module-theme-holder,
+    .jhu-theme-holder {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 425px) {
+    .cbt-banner-header {
+        padding: 1.25rem;
+    }
+
+    .cbt-image-banner > .cbt-banner-image {
+        min-height: 10rem;
+    }
+}
+
+@media print {
+    .cbt-banner {
+        display: block;
+        background: transparent;
+        color: #000;
+    }
+
+    .cbt-banner-header {
+        padding: 0;
+    }
+
+    .cbt-banner-header a,
+    .cbt-banner-header a:visited {
+        color: #000 !important;
+        text-decoration: underline !important;
+    }
+
+    .cbt-banner-context {
+        border-color: #000;
+        background: #fff;
+        color: #000;
+    }
+
+    .cbt-banner-header .cbt-banner-context a,
+    .cbt-banner-header .cbt-banner-context a:visited {
+        color: #000 !important;
+    }
+
+    .cbt-image-banner > .cbt-banner-image {
+        display: none;
+    }
+}
+.jhu-learning-outcome {
+    margin: 0 0 var(--wse-component-separation);
+    padding: 1.5rem 2.5rem 2.5rem;
+    background: var(--wse-surface);
+}
+
+.jhu-learning-outcome > :first-child {
+    margin-top: 0;
+}
+
+.jhu-learning-outcome > :last-child {
+    margin-bottom: 0;
+}
+
+.jhu-learning-outcome__lists {
+    margin-top: 1.25rem;
+    padding: 1.5rem;
+    background: var(--wse-white);
+}
+
+.jhu-learning-outcome__lists > :first-child {
+    margin-top: 0;
+}
+
+.jhu-learning-outcome__lists > :last-child {
+    margin-bottom: 0;
+}
+
+.jhu-learning-outcome + .cbt-module-assignments__container {
+    margin-top: 1.5rem;
+}
+
+.cbt-module-assignments__container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: var(--wse-component-separation);
+    padding: 1.5rem 2.5rem 2rem;
+    background: var(--wse-surface);
+}
+
+.cbt-module-assignments__heading,
+.cbt-module-assignments__message {
+    margin: 0;
+}
+
+.cbt-module-assignments__message[data-state="error"] {
+    color: var(--wse-red);
+    font-weight: 700;
+}
+
+.cbt-module-assignments__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cbt-module-assignments__item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.875rem 1rem;
+    border: 1px solid var(--wse-border);
+    background: var(--wse-white);
+}
+
+.cbt-module-assignments__main {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.cbt-module-assignments__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 0.25rem;
+}
+
+.cbt-module-assignments__type,
+.cbt-module-assignments__status {
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.cbt-module-assignments__type,
+.cbt-module-assignments__status--available {
+    color: var(--wse-navy);
+}
+
+.cbt-module-assignments__status--complete {
+    color: var(--wse-green);
+}
+
+.cbt-module-assignments__status--incomplete,
+.cbt-module-assignments__status--locked {
+    color: var(--wse-muted-text);
+}
+
+.cbt-module-assignments__due-date {
+    flex: 0 0 auto;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.staff-card {
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    border-top: 0.375rem solid var(--wse-spirit-blue);
+    background: var(--wse-surface);
+}
+
+.staff-image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.staff-image img {
+    display: block;
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.staff-name {
+    margin: 0;
+    color: var(--wse-navy);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.staff-email {
+    margin: 0.5rem 0 0;
+    font-weight: 700;
+    text-align: center;
+}
+
+.staff-description {
+    margin: 1rem 0 0;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.staff-card-grid-4 .staff-card {
+    padding: 1.5rem;
+}
+
+.staff-card-grid-4 {
+    margin-bottom: var(--wse-component-separation);
+}
+
+/* Semantic tables receive the WSE presentation on Canvas Pages, in the
+   Syllabus description, Assignment descriptions, Discussion and Announcement
+   messages, supported quiz content, the RCE, or an authored-content wrapper.
+   Named variants retain the wider course-outline/rubric layout, and the legacy
+   .JHU-table alias remains opt-in for existing snippets. */
+#wiki_page_show > .user_content table,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] table,
+#assignment_show > .description table,
+[data-testid="assignments-2-assignment-description"].user_content table,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) table,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) table,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) table,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) table,
+#tinymce table,
+.mce-content-body table,
+.cbt-content table,
+.wse-table--course-outline,
+.wse-table--rubric,
+.JHU-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.wse-table--course-outline,
+.wse-table--rubric,
+.JHU-table {
+    min-width: 42rem;
+}
+
+#wiki_page_show > .user_content table caption,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] table caption,
+#assignment_show > .description table caption,
+[data-testid="assignments-2-assignment-description"].user_content table caption,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) table caption,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) table caption,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) table caption,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) table caption,
+#tinymce table caption,
+.mce-content-body table caption,
+.cbt-content table caption,
+.wse-table--course-outline caption,
+.wse-table--rubric caption,
+.JHU-table caption {
+    caption-side: top;
+    padding: 1rem 1.25rem;
+    border: 0;
+    background: var(--wse-surface);
+    color: var(--wse-navy);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: left;
+}
+
+#wiki_page_show > .user_content table :is(th, td),
+#course_syllabus.user_content[data-resource-type="syllabus.body"] table :is(th, td),
+#assignment_show > .description table :is(th, td),
+[data-testid="assignments-2-assignment-description"].user_content table :is(th, td),
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) table :is(th, td),
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) table :is(th, td),
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) table :is(th, td),
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) table :is(th, td),
+#tinymce table :is(th, td),
+.mce-content-body table :is(th, td),
+.cbt-content table :is(th, td),
+.wse-table--course-outline :is(th, td),
+.wse-table--rubric :is(th, td),
+.JHU-table :is(th, td) {
+    padding: 0.9375rem;
+    border: 1px solid var(--wse-border);
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Replies, quiz items, and feedback can appear in narrow panels. */
+.user_content[data-resource-type="announcement.reply"] table :is(th, td),
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) table :is(th, td),
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) table :is(th, td) {
+    overflow-wrap: anywhere;
+}
+
+#wiki_page_show > .user_content table :is(thead th, th[scope="col"]),
+#course_syllabus.user_content[data-resource-type="syllabus.body"] table :is(thead th, th[scope="col"]),
+#assignment_show > .description table :is(thead th, th[scope="col"]),
+[data-testid="assignments-2-assignment-description"].user_content table :is(thead th, th[scope="col"]),
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) table :is(thead th, th[scope="col"]),
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) table :is(thead th, th[scope="col"]),
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) table :is(thead th, th[scope="col"]),
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) table :is(thead th, th[scope="col"]),
+#tinymce table :is(thead th, th[scope="col"]),
+.mce-content-body table :is(thead th, th[scope="col"]),
+.cbt-content table :is(thead th, th[scope="col"]),
+.wse-table--course-outline thead th,
+.wse-table--rubric thead th,
+.JHU-table thead th {
+    background: var(--wse-navy);
+    color: var(--wse-white);
+    font-weight: 700;
+}
+
+#wiki_page_show > .user_content table tbody th[scope="row"],
+#course_syllabus.user_content[data-resource-type="syllabus.body"] table tbody th[scope="row"],
+#assignment_show > .description table tbody th[scope="row"],
+[data-testid="assignments-2-assignment-description"].user_content table tbody th[scope="row"],
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) table tbody th[scope="row"],
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) table tbody th[scope="row"],
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) table tbody th[scope="row"],
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) table tbody th[scope="row"],
+#tinymce table tbody th[scope="row"],
+.mce-content-body table tbody th[scope="row"],
+.cbt-content table tbody th[scope="row"],
+.wse-table--course-outline tbody th[scope="row"],
+.wse-table--rubric tbody th[scope="row"],
+.JHU-table tbody th[scope="row"] {
+    background: var(--wse-surface);
+    color: var(--wse-text);
+    font-weight: 700;
+}
+
+#wiki_page_show > .user_content table td ul,
+#course_syllabus.user_content[data-resource-type="syllabus.body"] table td ul,
+#assignment_show > .description table td ul,
+[data-testid="assignments-2-assignment-description"].user_content table td ul,
+.user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) table td ul,
+.user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) table td ul,
+:is(
+    #quiz_show > .quiz-header > .description.user_content,
+    #quiz-instructions.user_content,
+    #new-quizzes-root .instructionsShowText.user_content,
+    #new-quizzes-root [data-resource-type="quiz"] .user_content,
+    #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+    #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+    #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+    #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+    #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+    #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+) table td ul,
+.display_question :is(
+    .text > .question_text.user_content,
+    .answer > .answer_row.user_content > .answer_label,
+    .answer :is(.answer_html, .answer_match_left_html),
+    .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+) table td ul,
+#tinymce table td ul,
+.mce-content-body table td ul,
+.cbt-content table td ul,
+.wse-table--course-outline td ul,
+.wse-table--rubric td ul,
+.JHU-table td ul {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+@media (max-width: 34rem) {
+    .jhu-learning-outcome,
+    .cbt-module-assignments__container {
+        padding: 1.25rem;
+    }
+
+    .cbt-module-assignments__item {
+        flex-direction: column;
+    }
+
+    .cbt-module-assignments__due-date {
+        text-align: left;
+        white-space: normal;
+    }
+
+    .staff-card {
+        padding: 1.5rem;
+    }
+}
+
+@media print {
+    .staff-card,
+    .jhu-learning-outcome,
+    .cbt-module-assignments__container {
+        border: 1px solid #000;
+        background: transparent;
+    }
+
+    #wiki_page_show > .user_content table :is(thead th, th[scope="col"]),
+    #course_syllabus.user_content[data-resource-type="syllabus.body"] table :is(thead th, th[scope="col"]),
+    #assignment_show > .description table :is(thead th, th[scope="col"]),
+    [data-testid="assignments-2-assignment-description"].user_content table :is(thead th, th[scope="col"]),
+    .user_content:is([data-resource-type="discussion_topic.body"], [data-resource-type="discussion_topic.reply"]) table :is(thead th, th[scope="col"]),
+    .user_content:is([data-resource-type="announcement.body"], [data-resource-type="announcement.reply"]) table :is(thead th, th[scope="col"]),
+    :is(
+        #quiz_show > .quiz-header > .description.user_content,
+        #quiz-instructions.user_content,
+        #new-quizzes-root .instructionsShowText.user_content,
+        #new-quizzes-root [data-resource-type="quiz"] .user_content,
+        #new-quizzes-root [data-automation="sdk-item-wrapper"] .user_content,
+        #new-quizzes-root :is([data-testid="stimulus-content"], [data-automation="sdk-stimulus-LeftPanelShow-content"], [data-automation="sdk-text-block-LeftPanelShow-content"]) .user_content,
+        #new-quizzes-root :where([data-automation="sdk-take-component"] > div > div[role="group"][tabindex="-1"][aria-label], [data-automation="sdk-take-component"] > div > div > div[role="group"][tabindex="-1"][aria-label]) .user_content,
+        #new-quizzes-root :where(div:has(> [data-automation="sdk-session-item-results-list-header"]) + div > div > div > div > div:first-child > div > div:first-child:has(> div:only-child) + div[tabindex="-1"]) > .user_content,
+        #new-quizzes-root :is(div:has(> [data-automation="sdk-answer-feedback-results-view"]), [data-automation="sdk-answer-feedback-display"]) .user_content,
+        #questions:where(.assessment_results) .display_question > .quiz_comment:has(> :where(p.correct_comments, p.incorrect_comments, p.neutral_comments))
+    ) table :is(thead th, th[scope="col"]),
+    .display_question :is(
+        .text > .question_text.user_content,
+        .answer > .answer_row.user_content > .answer_label,
+        .answer :is(.answer_html, .answer_match_left_html),
+        .quiz_comment > :is(.answer_comment_html, .question_comment_html)
+    ) table :is(thead th, th[scope="col"]),
+    #tinymce table :is(thead th, th[scope="col"]),
+    .mce-content-body table :is(thead th, th[scope="col"]),
+    .cbt-content table :is(thead th, th[scope="col"]),
+    .wse-table--course-outline thead th,
+    .wse-table--rubric thead th,
+    .JHU-table thead th {
+        border-color: #000;
+        background: transparent;
+        color: #000;
+    }
+}
+/* Tabs retain stable dimensions in every state. If JS is absent, all panels
+   remain visible in source order. */
+.cbt-tabs {
+    margin: 0 0 var(--wse-component-separation);
+}
+
+.cbt-tab-trigger-list {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cbt-tab-trigger {
+    display: inline-flex;
+    min-width: 0;
+    min-height: 3.5rem;
+    flex: 1 1 10rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    margin: 0;
+    padding: 0.875rem 1rem;
+    border: 0;
+    border-top: 0.5rem solid transparent;
+    background: var(--wse-white);
+    color: var(--wse-navy);
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.cbt-tab-trigger.active,
+.cbt-tab-trigger[aria-selected="true"] {
+    border-top-color: var(--wse-blue);
+    background: var(--wse-surface);
+    color: var(--wse-navy);
+}
+
+#wiki_page_show > .user_content .cbt-tab-trigger:hover,
+#tinymce .cbt-tab-trigger:hover,
+.mce-content-body .cbt-tab-trigger:hover,
+.cbt-content .cbt-tab-trigger:hover,
+.cbt-tab-trigger:hover {
+    color: var(--wse-green);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25rem;
+}
+
+.cbt-tab-trigger:focus-visible {
+    position: relative;
+    z-index: 1;
+    outline: 0;
+    box-shadow: 0 0 0 2px var(--wse-focus-inner), 0 0 0 5px var(--wse-focus-outer);
+}
+
+.cbt-tab-content {
+    padding: 1.5rem 2rem;
+    background: var(--wse-surface);
+    color: var(--wse-text);
+}
+
+.cbt-tab-content > :first-child {
+    margin-top: 0;
+}
+
+.cbt-tab-content > :last-child {
+    margin-bottom: 0;
+}
+
+.cbt-tab-trigger.icon-tab > i {
+    flex: 0 0 auto;
+    color: inherit;
+}
+
+/* Theme JS does not run inside the RCE iframe. Authors must see every panel. */
+#tinymce .cbt-tab-content,
+#tinymce .cbt-tab-content[hidden],
+.mce-content-body .cbt-tab-content,
+.mce-content-body .cbt-tab-content[hidden] {
+    display: block !important;
+    visibility: visible !important;
+}
+
+.cbt-welcome-message {
+    margin-bottom: 2.5rem;
+    padding-left: 2.5rem;
+}
+
+.cbt-learner {
+    font-size: 1.875rem;
+    font-weight: 700;
+}
+
+.zoom-link-container {
+    --wse-heading-color: var(--wse-white);
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin: 0 0 var(--wse-component-separation);
+    padding: 2rem 2.5rem;
+    background: var(--wse-navy);
+    color: var(--wse-white);
+}
+
+.zoom-details {
+    display: flex;
+    flex: 1 1 34rem;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.zoom-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.zoom-heading > :is(h2, h3),
+.zoom-description,
+.zoom-date-time {
+    color: inherit;
+}
+
+.zoom-heading > :is(h2, h3) {
+    margin: 0;
+}
+
+.zoom-heading > :is(i[class^="icon-"], i[class*=" icon-"]) {
+    flex: 0 0 auto;
+    color: var(--wse-yellow);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.zoom-date-time {
+    margin: 0 0 1rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.zoom-description {
+    margin: 0;
+}
+
+.zoom-link {
+    flex: 0 0 auto;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.zoom-link .Button,
+.zoom-link .Button:visited {
+    box-sizing: border-box;
+    border-color: var(--wse-white);
+    background: var(--wse-white);
+    color: var(--wse-navy);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.zoom-link .Button:hover:not(:focus-visible) {
+    border-color: var(--wse-yellow);
+    background: var(--wse-yellow);
+    color: var(--wse-navy);
+}
+
+.zoom-link .Button:focus-visible {
+    outline: 0;
+    box-shadow: 0 0 0 2px var(--wse-navy), 0 0 0 5px var(--wse-white);
+}
+
+@media (max-width: 34rem) {
+    .cbt-tab-trigger {
+        flex-basis: 100%;
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    .cbt-tab-content,
+    .zoom-link-container {
+        padding: 1.25rem;
+    }
+
+    .cbt-welcome-message {
+        padding-left: 0;
+    }
+
+    .zoom-details,
+    .zoom-link,
+    .zoom-link .Button {
+        width: 100%;
+    }
+}
+
+@media print {
+    .cbt-tab-trigger-list {
+        display: block;
+        margin-bottom: 0.5rem;
+    }
+
+    .cbt-tab-trigger,
+    .cbt-tab-trigger.active,
+    .cbt-tab-trigger[aria-selected="true"] {
+        display: block;
+        min-height: 0;
+        padding: 0.25rem 0;
+        border: 0;
+        background: transparent;
+        color: #000;
+        text-align: left;
+    }
+
+    .cbt-tab-content,
+    .cbt-tab-content[hidden] {
+        display: block !important;
+        padding: 1rem 0;
+        background: transparent;
+    }
+
+    .zoom-link-container {
+        border: 1px solid #000;
+        background: transparent;
+        color: #000;
+    }
+}
+
+@media (forced-colors: active) {
+    .cbt-tab-trigger:focus-visible {
+        outline: 3px solid Highlight;
+        box-shadow: none;
+    }
+
+    .cbt-tab-trigger.active,
+    .cbt-tab-trigger[aria-selected="true"] {
+        border-top-color: Highlight;
+    }
+
+    .zoom-link .Button:focus-visible {
+        outline: 3px solid Highlight;
+        box-shadow: none;
+    }
+}
+/* Small compatibility hooks that remain component-scoped. */
+.cbt-column {
+    width: 100%;
+}
+
+.heading-para > :first-child {
+    margin-top: 0;
+}
+
+.heading-para > :last-child {
+    margin-bottom: 0;
+}
+
+.cbt-page-footer {
+    margin-top: 1.25rem;
+}
+
+.cbt-footer-home-button a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+/* Canvas supplies .grid-row and .col-*; no WSE grid implementation lives here. */
+
+@media (prefers-reduced-motion: reduce) {
+    .cbt-accordion-state-icon,
+    .cbt-tab-trigger {
+        transition: none;
+    }
+}
+
+@media print {
+    :root {
+        --wse-component-separation: var(--wse-space-4);
+    }
+}
+/* Role utilities are presentation conveniences, never authorization. The
+   default is visible so a missing JS file cannot remove authored content. */
+.teacher-designer-ta-only,
+.teacher-designer-only,
+.grader-access-only,
+.grader-access-inline {
+    padding: 0.125rem 0.375rem;
+    border-radius: 3px;
+    background: var(--wse-surface);
+}
+
+html[data-canvas-role-state="pending"] :is(
+    .teacher-designer-ta-only,
+    .teacher-designer-only,
+    .grader-access-only,
+    .grader-access-inline
+),
+html[data-canvas-role-state="resolved"] :is(
+    .teacher-designer-ta-only,
+    .teacher-designer-only,
+    .grader-access-only,
+    .grader-access-inline
+) {
+    display: none !important;
+}
+
+html[data-canvas-role-state="resolved"].role-teacher :is(
+    .teacher-designer-ta-only,
+    .teacher-designer-only,
+    .grader-access-only,
+    .grader-access-inline
+),
+html[data-canvas-role-state="resolved"].role-designer :is(
+    .teacher-designer-ta-only,
+    .teacher-designer-only,
+    .grader-access-only,
+    .grader-access-inline
+),
+html[data-canvas-role-state="resolved"].role-ta :is(
+    .teacher-designer-ta-only,
+    .teacher-designer-only,
+    .grader-access-only,
+    .grader-access-inline
+),
+html[data-canvas-role-state="resolved"].role-grader :is(
+    .grader-access-only,
+    .grader-access-inline
+) {
+    display: revert !important;
+}
